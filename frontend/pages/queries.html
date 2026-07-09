@@ -1,0 +1,107 @@
+<!-- frontend/pages/queries.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SQL Queries</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet" href="../css/queries.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <span>University DBMS</span>
+
+    </div>
+
+    <ul>
+
+        <li><a href="../index.html">Home</a></li>
+
+        <li><a href="departments.html">Departments</a></li>
+
+        <li><a href="students.html">Students</a></li>
+
+        <li><a href="instructors.html">Instructors</a></li>
+
+        <li><a href="courses.html">Courses</a></li>
+
+        <li><a class="active">SQL Queries</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="page">
+
+    <div class="page-header">
+
+        <h1>SQL Queries</h1>
+
+    </div>
+
+    <div class="query-buttons">
+
+        <button onclick="runQuery(1)">
+
+            Students By Department
+
+        </button>
+
+        <button onclick="runQuery(2)">
+
+            Instructor By Course
+
+        </button>
+
+        <button onclick="runQuery(3)">
+
+            Average GPA By Department
+
+        </button>
+
+        <button onclick="runQuery(4)">
+
+            High Budget Departments
+
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead id="tableHead">
+
+        </thead>
+
+        <tbody id="tableBody">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="../js/queries.js"></script>
+
+</body>
+
+</html>

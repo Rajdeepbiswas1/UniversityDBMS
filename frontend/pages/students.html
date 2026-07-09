@@ -1,0 +1,170 @@
+<!-- frontend/pages/students.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Students</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet" href="../css/students.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <span>University DBMS</span>
+
+    </div>
+
+    <ul>
+
+        <li><a href="../index.html">Home</a></li>
+
+        <li><a href="departments.html">Departments</a></li>
+
+        <li><a class="active">Students</a></li>
+
+        <li><a href="instructors.html">Instructors</a></li>
+
+        <li><a href="courses.html">Courses</a></li>
+
+        <li><a href="queries.html">SQL Queries</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="page">
+
+    <div class="page-header">
+
+        <h1>Students</h1>
+
+        <button id="addBtn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Student
+
+        </button>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Student">
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>First Name</th>
+
+                <th>Last Name</th>
+
+                <th>GPA</th>
+
+                <th>Department</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<div class="modal" id="studentModal">
+
+    <div class="modal-content">
+
+        <h2 id="modalTitle">
+
+            Add Student
+
+        </h2>
+
+        <input
+            type="hidden"
+            id="studentId">
+
+        <input
+            type="text"
+            id="firstName"
+            placeholder="First Name">
+
+        <input
+            type="text"
+            id="lastName"
+            placeholder="Last Name">
+
+        <input
+            type="number"
+            step="0.01"
+            id="gpa"
+            placeholder="GPA">
+
+        <input
+            type="number"
+            id="deptId"
+            placeholder="Department ID">
+
+        <div class="modal-buttons">
+
+            <button
+                class="danger"
+                id="cancelBtn">
+
+                Cancel
+
+            </button>
+
+            <button
+                id="saveBtn">
+
+                Save
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/students.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+<!-- frontend/pages/departments.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Departments</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet" href="../css/departments.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <span>University DBMS</span>
+
+    </div>
+
+    <ul>
+
+        <li><a href="../index.html">Home</a></li>
+
+        <li><a class="active">Departments</a></li>
+
+        <li><a href="students.html">Students</a></li>
+
+        <li><a href="instructors.html">Instructors</a></li>
+
+        <li><a href="courses.html">Courses</a></li>
+
+        <li><a href="queries.html">SQL Queries</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="page">
+
+    <div class="page-header">
+
+        <h1>Departments</h1>
+
+        <button id="addBtn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Department
+
+        </button>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Department...">
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Department Name</th>
+
+                <th>Budget</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="departmentTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+
+<!-- Modal -->
+
+<div class="modal" id="departmentModal">
+
+    <div class="modal-content">
+
+        <h2 id="modalTitle">
+
+            Add Department
+
+        </h2>
+
+        <input
+            type="hidden"
+            id="deptId">
+
+        <input
+            type="text"
+            id="deptName"
+            placeholder="Department Name">
+
+        <input
+            type="number"
+            id="deptBudget"
+            placeholder="Budget">
+
+        <div class="modal-buttons">
+
+            <button
+                class="danger"
+                id="cancelBtn">
+
+                Cancel
+
+            </button>
+
+            <button
+                id="saveBtn">
+
+                Save
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/departments.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>University Database Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <span>University DBMS</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html" class="active">Home</a></li>
+
+            <li><a href="pages/departments.html">Departments</a></li>
+
+            <li><a href="pages/students.html">Students</a></li>
+
+            <li><a href="pages/instructors.html">Instructors</a></li>
+
+            <li><a href="pages/courses.html">Courses</a></li>
+
+            <li><a href="pages/queries.html">SQL Queries</a></li>
+
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>University Database Management System</h1>
+
+        <p>
+
+            A centralized platform to manage Departments, Students,
+            Instructors, Courses and SQL Queries.
+
+        </p>
+
+    </section>
+
+    <section class="cards">
+
+        <div class="card" onclick="location.href='pages/departments.html'">
+
+            <i class="fa-solid fa-building"></i>
+
+            <h2>Departments</h2>
+
+            <p>View, Add, Update and Delete Departments.</p>
+
+        </div>
+
+        <div class="card" onclick="location.href='pages/students.html'">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            <h2>Students</h2>
+
+            <p>Manage Student Information.</p>
+
+        </div>
+
+        <div class="card" onclick="location.href='pages/instructors.html'">
+
+            <i class="fa-solid fa-chalkboard-user"></i>
+
+            <h2>Instructors</h2>
+
+            <p>Manage Instructor Records.</p>
+
+        </div>
+
+        <div class="card" onclick="location.href='pages/courses.html'">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <h2>Courses</h2>
+
+            <p>Manage Course Information.</p>
+
+        </div>
+
+        <div class="card wide" onclick="location.href='pages/queries.html'">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h2>SQL Queries</h2>
+
+            <p>Execute predefined database queries.</p>
+
+        </div>
+
+    </section>
+
+    <section class="actions">
+
+        <button id="sampleBtn">
+
+            <i class="fa-solid fa-database"></i>
+
+            Input Sample Data
+
+        </button>
+
+        <button id="resetBtn" class="danger">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Reset Database
+
+        </button>
+
+    </section>
+
+    <footer>
+
+        University Database Management System © 2026
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

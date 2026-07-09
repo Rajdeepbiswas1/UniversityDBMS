@@ -1,0 +1,163 @@
+<!-- frontend/pages/courses.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Courses</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet" href="../css/courses.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <span>University DBMS</span>
+
+    </div>
+
+    <ul>
+
+        <li><a href="../index.html">Home</a></li>
+
+        <li><a href="departments.html">Departments</a></li>
+
+        <li><a href="students.html">Students</a></li>
+
+        <li><a href="instructors.html">Instructors</a></li>
+
+        <li><a class="active">Courses</a></li>
+
+        <li><a href="queries.html">SQL Queries</a></li>
+
+    </ul>
+
+</nav>
+
+<div class="page">
+
+    <div class="page-header">
+
+        <h1>Courses</h1>
+
+        <button id="addBtn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Course
+
+        </button>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Course">
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Course Code</th>
+
+                <th>Course Title</th>
+
+                <th>Credits</th>
+
+                <th>Instructor</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="courseTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<div class="modal" id="courseModal">
+
+    <div class="modal-content">
+
+        <h2 id="modalTitle">
+
+            Add Course
+
+        </h2>
+
+        <input
+            type="text"
+            id="courseCode"
+            placeholder="Course Code">
+
+        <input
+            type="text"
+            id="courseTitle"
+            placeholder="Course Title">
+
+        <input
+            type="number"
+            id="credits"
+            placeholder="Credits">
+
+        <input
+            type="number"
+            id="instructorId"
+            placeholder="Instructor ID">
+
+        <div class="modal-buttons">
+
+            <button
+                class="danger"
+                id="cancelBtn">
+
+                Cancel
+
+            </button>
+
+            <button
+                id="saveBtn">
+
+                Save
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/courses.js"></script>
+
+</body>
+
+</html>
